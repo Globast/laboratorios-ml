@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es"><!-- portada que enlaza los cinco laboratorios (rutas relativas: sirve en cualquier subcarpeta) -->
+<head>
+  <meta charset="utf-8"><!-- codificación -->
+  <meta name="viewport" content="width=device-width, initial-scale=1"><!-- móvil -->
+  <title>Laboratorios visuales de aprendizaje automático</title><!-- título de la pestaña -->
+  <style>
+    body { margin: 0; background: #ffffff; color: #0f172a; font-family: "Segoe UI", system-ui, sans-serif; } /* fondo blanco */
+    main { max-width: 860px; margin: 0 auto; padding: 32px 16px; } /* columna central */
+    h1 { font-size: 26px; margin: 0 0 6px; } /* título */
+    p { color: #64748b; line-height: 1.5; } /* texto secundario */
+    .lista { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin-top: 22px; } /* tarjetas adaptables */
+    a.tarjeta { display: block; border: 1px solid #e2e8f0; border-radius: 12px; padding: 16px; text-decoration: none; color: inherit; background: #f8fafc; } /* tarjeta */
+    a.tarjeta:hover, a.tarjeta:focus-visible { border-color: #2563eb; } /* resalte */
+    a.tarjeta b { color: #2563eb; font-size: 16px; } /* nombre */
+    a.tarjeta p { margin: 8px 0 0; font-size: 14px; } /* descripción */
+    footer { margin-top: 28px; font-size: 13px; color: #64748b; } /* pie */
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Laboratorios visuales de aprendizaje automático</h1>
+    <p>Cinco laboratorios interactivos en español para estudiar redes neuronales y evaluación de modelos con cálculos reales hechos en tu navegador.</p>
+    <div class="lista">
+      <a class="tarjeta" href="./rnn-lstm/"><b>Deep Learning Visual Lab</b><p>RNN y LSTM: cálculo paso a paso, BPTT y gradientes.</p></a>
+      <a class="tarjeta" href="./autoencoders-vae/"><b>Autoencoders &amp; VAE Lab</b><p>Autoencoders y autoencoders variacionales.</p></a>
+      <a class="tarjeta" href="./cnn/"><b>CNN Visual Lab</b><p>Convolución, equivarianza, pooling y aproximación.</p></a>
+      <a class="tarjeta" href="./mlp/"><b>MLP Visual Lab</b><p>Forward, backpropagation y entrenamiento de redes multicapa.</p></a>
+      <a class="tarjeta" href="./evaluacion/"><b>Model Evaluation Visual Lab</b><p>Matriz de confusión, ROC, precisión-recall, regresión y validación cruzada.</p></a>
+    </div>
+    <footer>Material de estudio basado en los apuntes del curso de Machine Learning y Deep Learning del Dr. Lihki Rubio (<a href="https://lihkir.github.io/">lihkir.github.io</a>). No es una publicación oficial del curso. El progreso se guarda solo en tu navegador.</footer>
+  </main>
+</body>
+</html>
